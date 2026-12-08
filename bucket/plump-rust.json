@@ -7,11 +7,11 @@
   "architecture": {
     "64bit": {
       "url": "https://github.com/jeffersongoncalves/plump-rust/releases/download/0.1.0/plump-rust-0.1.0-x86_64-pc-windows-msvc.zip",
-      "hash": ""
+      "hash": "1d0a87942aabaa39b3277e0426bf7fc46934fc536bcce65dbcee4a32bd3d85ef"
     },
     "arm64": {
       "url": "https://github.com/jeffersongoncalves/plump-rust/releases/download/0.1.0/plump-rust-0.1.0-aarch64-pc-windows-msvc.zip",
-      "hash": ""
+      "hash": "88a47e4808fc457d2b983d9fd023d633fbee20e532df37746e66e96c4880a976"
     }
   },
   "bin": "plump.exe",
