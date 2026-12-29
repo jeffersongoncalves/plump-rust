@@ -1,17 +1,17 @@
 {
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Query PHP package quality scores from Plumb (plumbphp.dev): show scores, trigger scans, view scan history.",
   "homepage": "https://github.com/jeffersongoncalves/plump-rust",
   "license": "MIT",
   "notes": "Installs as `plump`. Run `composer global remove jeffersongoncalves/plump-cli` first if you have the PHP version.",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/jeffersongoncalves/plump-rust/releases/download/0.1.1/plump-rust-0.1.1-x86_64-pc-windows-msvc.zip",
-      "hash": "ee9aecc7e48c4b6c003aed12f5bce83c81a994a654d0a09c098d6ae66f598b90"
+      "url": "https://github.com/jeffersongoncalves/plump-rust/releases/download/0.1.2/plump-rust-0.1.2-x86_64-pc-windows-msvc.zip",
+      "hash": "c590c07140697eb1f46aee2a216e5e7ec17da832917933c2cbf3309f406d8114"
     },
     "arm64": {
-      "url": "https://github.com/jeffersongoncalves/plump-rust/releases/download/0.1.1/plump-rust-0.1.1-aarch64-pc-windows-msvc.zip",
-      "hash": "79df34bc9de3a6c21fc36a076d6b87fe865f3fa5c84167d26b15abbf2b68f428"
+      "url": "https://github.com/jeffersongoncalves/plump-rust/releases/download/0.1.2/plump-rust-0.1.2-aarch64-pc-windows-msvc.zip",
+      "hash": "b50836f4310798fcaab8dd32c789e96038c7df24412540dcce5c88ec6edd2a9f"
     }
   },
   "bin": "plump.exe",
