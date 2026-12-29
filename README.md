@@ -40,7 +40,7 @@ winget install JeffersonGoncalves.PlumpRust
 **Cargo**
 
 ```console
-cargo install plump-rust
+cargo install jeffersongoncalves-plump-rust
 ```
 
 **Download**: grab the archive for your machine from [Releases](https://github.com/jeffersongoncalves/plump-rust/releases) (`x86_64-pc-windows-msvc` for most PCs, `aarch64-pc-windows-msvc` for ARM) and put `plump.exe` in a folder on your `PATH`. Linux (static musl) and macOS builds are there too.

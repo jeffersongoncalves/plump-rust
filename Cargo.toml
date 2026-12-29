@@ -1,6 +1,6 @@
 [package]
-name = "plump-rust"
-version = "0.1.1"
+name = "jeffersongoncalves-plump-rust"
+version = "0.1.2"
 edition = "2024"
 rust-version = "1.85"
 description = "Query PHP package quality scores from Plumb (plumbphp.dev) in the terminal: show scores, trigger scans, view scan history."
